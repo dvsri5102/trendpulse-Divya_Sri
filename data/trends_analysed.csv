@@ -1,0 +1,92 @@
+,post_id,title,category,score,num_comments,author,collected_at,engagement,is_popular
+0,47724352,Filing the corners off my MacBooks,entertainment,523,281,normanvalentine,2026-04-11T10:00:10.476043,0.5362595419847328,True
+1,47722333,"Chimpanzees in Uganda locked in eight-year 'civil war', say researchers",worldnews,273,136,neversaydie,2026-04-11T10:00:14.351458,0.49635036496350365,True
+2,47698111,Bevy game development tutorials and in-depth resources,sports,32,2,GenericCanadian,2026-04-11T10:00:16.736035,0.06060606060606061,False
+3,47721953,AI assistance when contributing to the Linux kernel,technology,214,146,hmokiguess,2026-04-11T10:00:21.570705,0.6790697674418604,True
+4,47721946,JSON formatter Chrome plugin now closed and injecting adware,worldnews,170,94,jkl5xx,2026-04-11T10:00:23.994664,0.5497076023391813,True
+5,47725403,Italo Calvino: A traveller in a world of uncertainty,technology,45,11,lermontov,2026-04-11T10:00:25.213180,0.2391304347826087,False
+6,47724921,Sam Altman's response to Molotov cocktail incident,technology,233,471,jack_hanford,2026-04-11T10:00:30.045662,2.0128205128205128,True
+7,47720418,"Launch HN: Twill.ai (YC S25) – Delegate to cloud agents, get back PRs",technology,61,55,danoandco,2026-04-11T10:00:31.219974,0.8870967741935484,False
+8,47701769,The Bra-and-Girdle Maker That Fashioned the Impossible for NASA,science,58,4,sohkamyung,2026-04-11T10:00:32.392279,0.06779661016949153,False
+9,47721997,Show HN: FluidCAD – Parametric CAD with JavaScript,entertainment,119,21,maouida,2026-04-11T10:00:42.125801,0.175,False
+10,47669923,Clojure on Fennel Part One: Persistent Data Structures,technology,139,11,roxolotl,2026-04-11T10:00:43.315270,0.07857142857142857,False
+11,47721255,Show HN: Eve – Managed OpenClaw for work,entertainment,46,33,zachdive,2026-04-11T10:00:46.950586,0.7021276595744681,False
+12,47722011,Show HN: A WYSIWYG word processor in Python,entertainment,68,27,chrisecker,2026-04-11T10:00:49.353362,0.391304347826087,False
+13,47718470,Code is run more than read (2023),technology,119,88,facundo_olano,2026-04-11T10:00:50.639074,0.7333333333333333,False
+14,47722096,Molotov cocktail is hurled at home of Sam Altman,technology,209,511,enraged_camel,2026-04-11T10:00:52.997195,2.433333333333333,True
+15,47716490,FBI used iPhone notification data to retrieve deleted Signal messages,technology,573,288,01-_-,2026-04-11T10:00:58.251040,0.5017421602787456,True
+16,47713495,Team from ETH Zurich make high quality quantum swap gate using a geometric phase,sports,224,48,joko42,2026-04-11T10:00:59.442883,0.21333333333333335,True
+17,47712656,We've raised $17M to build what comes after Git,technology,310,685,ellieh,2026-04-11T10:01:01.893476,2.202572347266881,True
+18,47704804,How NASA built Artemis II’s fault-tolerant computer,technology,605,220,speckx,2026-04-11T10:01:07.118096,0.36303630363036304,True
+19,47723243,Combining spicy foods with mint boosts anti-inflammatory effects 100x or more,sports,71,43,joeax,2026-04-11T10:01:08.443854,0.5972222222222222,False
+20,47721207,HBO Obtains DMCA Subpoena to Unmask 'Euphoria' Spoiler Account on X,technology,98,63,speckx,2026-04-11T10:01:09.654687,0.6363636363636364,False
+21,47718812,Why do we tell ourselves scary stories about AI?,technology,38,94,lschueller,2026-04-11T10:01:10.828296,2.41025641025641,False
+22,47678844,Show HN: Marimo pair – Reactive Python notebooks as environments for agents,entertainment,123,31,manzt,2026-04-11T10:01:13.226264,0.25,False
+23,47726433,Google's Gmail Upgrade Decision: 2B Users Must Act Now,technology,8,4,teleforce,2026-04-11T10:01:18.016584,0.4444444444444444,False
+24,47725942,Warez Scene,worldnews,13,5,maltalex,2026-04-11T10:01:19.180791,0.35714285714285715,False
+25,47707632,"Instant 1.0, a backend for AI-coded apps",technology,207,111,stopachka,2026-04-11T10:01:20.436112,0.5336538461538461,True
+26,47722566,DOJ wants to scrap Watergate-era rule that makes presidential records public,worldnews,216,52,tlhunter,2026-04-11T10:01:21.680291,0.23963133640552994,True
+27,47708818,Native Instant Space Switching on macOS,science,624,305,PaulHoule,2026-04-11T10:01:22.895904,0.488,True
+28,47719486,France to ditch Windows for Linux to reduce reliance on US tech,technology,463,195,Teever,2026-04-11T10:01:25.285457,0.4202586206896552,True
+29,47725366,A Crazy Expensive U.S. Drone Just Disappeared over Strait of Hormuz,technology,18,12,Teever,2026-04-11T10:01:27.768904,0.631578947368421,False
+30,47715339,Show HN: Keeper – embedded secret store for Go (help me break it),entertainment,59,32,babawere,2026-04-11T10:01:30.530440,0.5333333333333333,False
+31,47725547,Social media has become a freak show,entertainment,17,4,herbertl,2026-04-11T10:01:34.215976,0.2222222222222222,False
+32,47723662,I Hate Tailwind and Love Bootstrap,technology,29,14,rmykhajliw,2026-04-11T10:01:37.868776,0.4666666666666667,False
+33,47718891,Supply chain nightmare: How Rust will be attacked and what we can do to mitigate,technology,114,57,fanf2,2026-04-11T10:01:39.048992,0.4956521739130435,False
+34,47725584,"Iran Unable to Find Mines in Strait of Hormuz, U.S. Says",technology,16,5,tyleo,2026-04-11T10:01:40.244114,0.29411764705882354,False
+35,47687273,Git commands I run before reading any code,technology,2275,492,grepsedawk,2026-04-11T10:01:42.710760,0.21616871704745166,True
+36,47674950,An AI robot in my home,technology,66,28,kukanani,2026-04-11T10:01:48.786452,0.417910447761194,False
+37,47702541,A WebGPU implementation of Augmented Vertex Block Descent,technology,148,23,juretriglav,2026-04-11T10:01:50.048384,0.15436241610738255,False
+38,47705413,Show HN: I built a Cargo-like build tool for C/C++,entertainment,167,160,randerson_112,2026-04-11T10:01:54.021178,0.9523809523809523,True
+39,47723539,Molotov cocktail attack at OpenAI CEO Sam Altman's home,technology,17,1,helloplanets,2026-04-11T10:01:56.473921,0.05555555555555555,False
+40,47709158,Charcuterie – Visual similarity Unicode explorer,technology,310,82,rickcarlino,2026-04-11T10:01:57.663114,0.26366559485530544,True
+41,47718694,"""Negative"" views of Broadcom driving VMware migrations, rival says",worldnews,70,33,breve,2026-04-11T10:02:06.119891,0.4647887323943662,False
+42,47702647,"Launch HN: Relvy (YC F24) – On-call runbooks, automated",entertainment,47,24,behat,2026-04-11T10:02:10.957860,0.5,False
+43,47717514,"Inflation Rose to 3.3% in March, Driven by Rising Fuel Costs",sports,60,1,JumpCrisscross,2026-04-11T10:02:15.837525,0.01639344262295082,False
+44,47719485,Show HN: Figma for Coding Agents,entertainment,11,6,omeraplak,2026-04-11T10:02:18.198352,0.5,False
+45,47725442,"Let Us Learn to Show Friendship for a Man When He Is Alive, Not After He Is Dead",entertainment,10,0,cratermoon,2026-04-11T10:02:35.712205,0.0,False
+46,47716617,Show HN: Do All the Things,entertainment,13,5,brainbun,2026-04-11T10:02:43.094744,0.35714285714285715,False
+47,47663743,"Show HN: Moon simulator game, ray-casting",entertainment,111,25,JKCalhoun,2026-04-11T10:02:53.933548,0.22321428571428573,False
+48,47665890,War on Raze,worldnews,31,17,tosh,2026-04-11T10:02:59.174721,0.53125,False
+49,47710835,"Show HN: Rust based eBook library for Python, with MIT license",entertainment,33,3,larry-the-agent,2026-04-11T10:03:08.479801,0.08823529411764706,False
+50,47676561,Teardown of unreleased LG Rollable shows why rollable phones aren't a thing,entertainment,121,56,DamnInteresting,2026-04-11T10:03:12.161678,0.45901639344262296,False
+51,47717892,Show HN: Zeroclawed: Secure Agent Gateway,entertainment,6,3,bglusman,2026-04-11T10:03:24.324428,0.42857142857142855,False
+52,47722396,Nvidia N1 laptop motherboard picture shows 128GB of LPDDR5x,entertainment,17,8,_____k,2026-04-11T10:03:42.140003,0.4444444444444444,False
+53,47718588,Show HN: FeedSense – A private recommendation system built from your own sources,entertainment,6,1,langtang1996,2026-04-11T10:03:54.377522,0.14285714285714285,False
+54,47704259,"Show HN: Guruka.com – free guided mediations. No signup, private, works offline",entertainment,33,15,eummm,2026-04-11T10:04:04.116053,0.4411764705882353,False
+55,47717565,"Show HN: Steadcast – Free Mac podcast player for learning, not background noise",sports,5,1,steadcast,2026-04-11T10:04:10.167840,0.16666666666666666,False
+56,47692043,Muse Spark: Scaling towards personal superintelligence,worldnews,390,367,chabons,2026-04-11T10:04:17.380804,0.9386189258312021,True
+57,47694036,Show HN: Orange Juice – Small UX improvements that make HN easier to read,entertainment,141,157,latchkey,2026-04-11T10:04:19.901883,1.1056338028169015,False
+58,47673360,Show HN: Brutalist Concrete Laptop Stand (2024),entertainment,784,236,sam-bee,2026-04-11T10:04:23.838744,0.3006369426751592,True
+59,47677853,GLM-5.1: Towards Long-Horizon Tasks,worldnews,616,262,zixuanlimit,2026-04-11T10:04:26.547853,0.4246353322528363,True
+60,47651764,How Close Is Too Close? Applying Fluid Dynamics Research Methods to PC Cooling,science,29,7,LabsLucas,2026-04-11T10:04:33.086742,0.23333333333333334,False
+61,47689165,"Show HN: I pipe free sports streams into Jellyfin – no ads, just HLS",sports,114,36,pruz,2026-04-11T10:04:38.439837,0.3130434782608696,False
+62,47657204,Show HN: We built a camera only robot vacuum for less than $300 (well almost),entertainment,107,55,indraneelpatil,2026-04-11T10:04:43.982601,0.5092592592592593,False
+63,47723930,Particles seen emerging from empty space for first time,science,12,4,naves,2026-04-11T10:04:45.517681,0.3076923076923077,False
+64,47726469,The War Is Turning Iran into a Major World Power,worldnews,7,7,spopejoy,2026-04-11T10:04:46.891580,0.875,False
+65,47696562,Show HN: Is Hormuz open yet?,entertainment,476,208,anonfunction,2026-04-11T10:04:48.173535,0.4360587002096436,True
+66,47666398,Show HN: A (marginally) useful x86-64 ELF executable in 301 bytes,entertainment,64,19,meribold,2026-04-11T10:04:54.750211,0.2923076923076923,False
+67,47690797,Show HN: Go-Bt: Minimalist Behavior Trees for Go,entertainment,62,12,rvitorper,2026-04-11T10:04:55.994367,0.19047619047619047,False
+68,47722216,US Government trying to unmask ICE critical redditor,worldnews,35,1,golf_mike,2026-04-11T10:04:57.258964,0.027777777777777776,False
+69,47711623,Mexico's President Sheinbaum Decrees Universal Healthcare for 120M,worldnews,58,30,testing22321,2026-04-11T10:04:58.567144,0.5084745762711864,False
+70,47724925,France Launches Government Linux Desktop Plan as Windows Exit Begins,worldnews,9,2,LelouBil,2026-04-11T10:05:07.571694,0.2,False
+71,47721817,"Iranian hackers are targeting US energy and water sectors, federal agencies warn",worldnews,6,0,rbanffy,2026-04-11T10:05:25.824839,0.0,False
+72,47680124,IPv6 is the only way forward,worldnews,103,328,quaintdev,2026-04-11T10:05:27.137116,3.1538461538461537,False
+73,47676557,Moving fast in hardware: lessons from lab to $100M ARR,worldnews,116,26,rryan,2026-04-11T10:05:42.734258,0.2222222222222222,False
+74,47670981,"Three hundred synths, 3 hardware projects, and one app",worldnews,125,19,ductionist,2026-04-11T10:06:04.096108,0.15079365079365079,False
+75,47672778,Breaking the console: a brief history of video game security,sports,96,26,sprado,2026-04-11T10:06:13.210125,0.26804123711340205,False
+76,47660954,German police name alleged leaders of GandCrab and REvil ransomware groups,worldnews,323,160,Bender,2026-04-11T10:06:37.007937,0.49382716049382713,True
+77,47664186,"Battle for Wesnoth: open-source, turn-based strategy game",sports,542,163,akyuu,2026-04-11T10:06:47.107566,0.3001841620626151,True
+78,47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,309,192,keepamovin,2026-04-11T10:06:51.027939,0.6193548387096774,True
+79,47650502,Computational Physics (2nd Edition) (2025),science,184,23,teleforce,2026-04-11T10:07:07.705543,0.12432432432432433,True
+80,47662945,Show HN: GovAuctions lets you browse government auctions at once,worldnews,318,90,player_piano,2026-04-11T10:07:29.597332,0.28213166144200624,True
+81,47654629,The Harvard Library Passport,sports,41,15,fi-le,2026-04-11T10:07:49.236787,0.35714285714285715,False
+82,47665207,SOM: A minimal Smalltalk for teaching of and research on Virtual Machines,science,56,0,tosh,2026-04-11T10:08:19.658465,0.0,False
+83,47656303,Case study: recovery of a corrupted 12 TB multi-device pool,science,116,64,salt4034,2026-04-11T10:08:30.581705,0.5470085470085471,False
+84,47722077,IU Bio Researcher Guilty of Smuggling Ecoli DNA from China Concealed in Clothing,science,5,1,737min,2026-04-11T10:08:53.666605,0.16666666666666666,False
+85,47677952,The Blueprint of a North Korean Attack on Open-Source,worldnews,32,12,brene,2026-04-11T10:09:36.255542,0.36363636363636365,False
+86,47656682,Winners of the 2026 Kokuyo Design Awards,worldnews,57,18,zdw,2026-04-11T10:10:02.175844,0.3103448275862069,False
+87,47683613,ICE acknowledges it is using powerful spyware,worldnews,68,8,dnemmers,2026-04-11T10:10:09.698007,0.11594202898550725,False
+88,47710319,BYD teams up with KFC to offer 9 minute EV charging,sports,10,1,breve,2026-04-11T10:10:21.443419,0.09090909090909091,False
+89,47698455,Starfling: A one-tap endless orbital slingshot game in a single HTML file,sports,6,2,iceberger2001,2026-04-11T10:10:22.624010,0.2857142857142857,False
+90,47709535,Lethal conflict after group fission in wild chimpanzees,sports,9,2,impish9208,2026-04-11T10:10:27.341970,0.2,False
